@@ -1,0 +1,11 @@
+apiVersion: extensions.agents.x-k8s.io/v1alpha1
+kind: SandboxWarmPool
+metadata:
+  name: python-warmpool
+  namespace: agent-sandbox-demo
+spec:
+  updateStrategy:
+    type: Recreate
+  replicas: 2
+  sandboxTemplateRef:
+    name: python-runtime-template
